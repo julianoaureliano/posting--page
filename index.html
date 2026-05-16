@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meu blog</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <nav>
+      <h1>Mini blog</h1>
+    </nav>
+
+    <main>
+      <section>
+        <h2>Criar novo post</h2>
+
+        <form id="form-post">
+          <input
+            type="text"
+            id="titulo"
+            placeholder="Digite o título do post"
+            required
+          />
+
+          <textarea
+            id="conteudo"
+            placeholder="Digite o conteúdo do post"
+            required
+          ></textarea>
+
+          <button type="submit">Publicar</button>
+        </form>
+      </section>
+
+      <article>
+        <h2 id="renderizador-titulo"></h2>
+
+        <p id="renderizador-conteudo"></p>
+      </article>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
